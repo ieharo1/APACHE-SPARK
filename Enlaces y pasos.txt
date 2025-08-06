@@ -1,0 +1,29 @@
+Manual guiado:
+
+https://medium.com/@MarinAgli1/setting-up-a-spark-standalone-cluster-on-docker-in-layman-terms-8cbdc9fdd14b
+
+NOTA:
+
+Usar los archivos proporcionados en este archivo comprimido dentro de la carpeta Spark, ya que los del ejercicio están sobre una versión anterior de Spark, fue actualizado el ejercicio para trabajar sobre la versión 3.5.6
+
+Al final se construyen los contenedores solo con este comando:
+docker-compose up --scale spark-worker=4
+
+
+Para ejecutar cualquier comando: Una vez desplegado el clúster, se puede trabajar con el contenedor Spark Master (da-spark-master) desde la pestaña "Exec", aparecerá la consola de comandos, para enviar un script al nodo Spark MAster es tan sencillo como:
+
+Crear nuestros scripts en el directorio
+ /opt/spark/apps
+Cargar los datos en el directorio
+/opt/spark/data
+
+para ejecutar los scripts sobre el directorio /opt/spark/apps se usa el comando:
+
+spark-submit SuScript.py
+
+Podremos ver los resultados de nuestra ejecución en 
+http://localhost:9090/
+
+
+---
+Importante: Si se desea usar el comando Make en Windows, es necesario utilizar WSL Linux o instalar en make para Windows con herramientas como MSYS2 o similares.
