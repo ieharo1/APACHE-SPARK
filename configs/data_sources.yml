@@ -1,0 +1,14 @@
+datasets:
+  all:
+    - covid
+    - flights
+  covid:
+    description: Global COVID metrics (OWID)
+    url: https://raw.githubusercontent.com/owid/covid-19-data/master/public/data/owid-covid-data.csv
+    output: data/raw/covid/owid_covid_data.csv
+    min_size_mb: 50
+  flights:
+    description: US flights sample (OpenFlights routes)
+    url: https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat
+    output: data/raw/flights/routes.dat
+    min_size_mb: 1

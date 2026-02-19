@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/raw/
+data/lakehouse/
+data/outputs/
+spark-warehouse/
+
+.DS_Store
